@@ -14029,7 +14029,7 @@ These findings suggest that NBA salaries do not necessarily increase consistentl
 <div class="jp-InputArea jp-Cell-inputArea">
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="err">!</span><span class="n">pip</span> <span class="n">install</span> <span class="n">nbconvert</span>
+<div class="highlight hl-python"><pre><span></span><span class="n">jupyter</span> <span class="n">nbconvert</span> <span class="o">--</span><span class="n">to</span> <span class="n">html</span> <span class="o">--</span><span class="n">no</span><span class="o">-</span><span class="n">prompt</span> <span class="s2">"/content/drive/MyDrive/Colab Notebooks/2010-2025  NBA_Salary_Analysis.ipynb"</span> <span class="o">--</span><span class="n">output</span> <span class="n">index</span> <span class="o">--</span><span class="n">output</span><span class="o">-</span><span class="nb">dir</span> <span class="o">/</span><span class="n">content</span>
 </pre></div>
 </div>
 </div>
@@ -14041,65 +14041,8 @@ These findings suggest that NBA salaries do not necessarily increase consistentl
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Requirement already satisfied: nbconvert in /usr/local/lib/python3.13/dist-packages (7.18.0)
-Requirement already satisfied: beautifulsoup4 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (4.13.5)
-Requirement already satisfied: defusedxml in /usr/local/lib/python3.13/dist-packages (from nbconvert) (0.7.1)
-Requirement already satisfied: jinja2&gt;=3.0 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (3.1.6)
-Requirement already satisfied: jupyter-core&gt;=4.7 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (5.9.1)
-Requirement already satisfied: jupyterlab-pygments in /usr/local/lib/python3.13/dist-packages (from nbconvert) (0.3.0)
-Requirement already satisfied: markupsafe&gt;=2.0 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (3.0.4)
-Requirement already satisfied: mistune&lt;4,&gt;=2.0.3 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (3.4.0)
-Requirement already satisfied: nbclient&gt;=0.5.0 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (0.10.4)
-Requirement already satisfied: nbformat&gt;=5.7 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (5.11.1)
-Requirement already satisfied: packaging in /usr/local/lib/python3.13/dist-packages (from nbconvert) (26.4)
-Requirement already satisfied: pandocfilters&gt;=1.4.1 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (1.5.1)
-Requirement already satisfied: pygments&gt;=2.4.1 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (2.21.0)
-Requirement already satisfied: traitlets&gt;=5.1 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (5.7.1)
-Requirement already satisfied: turbohtml&gt;=1.16.1 in /usr/local/lib/python3.13/dist-packages (from nbconvert) (1.17.3)
-Requirement already satisfied: platformdirs&gt;=2.5 in /usr/local/lib/python3.13/dist-packages (from jupyter-core&gt;=4.7-&gt;nbconvert) (4.15.1)
-Requirement already satisfied: jupyter-client&gt;=6.1.12 in /usr/local/lib/python3.13/dist-packages (from nbclient&gt;=0.5.0-&gt;nbconvert) (7.4.9)
-Requirement already satisfied: entrypoints in /usr/local/lib/python3.13/dist-packages (from jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (0.4.2)
-Requirement already satisfied: nest-asyncio&gt;=1.5.4 in /usr/local/lib/python3.13/dist-packages (from jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (1.6.0)
-Requirement already satisfied: python-dateutil&gt;=2.8.2 in /usr/local/lib/python3.13/dist-packages (from jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (2.9.0.post0)
-Requirement already satisfied: pyzmq&gt;=23.0 in /usr/local/lib/python3.13/dist-packages (from jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (27.0.2)
-Requirement already satisfied: tornado&gt;=6.2 in /usr/local/lib/python3.13/dist-packages (from jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (6.6.1)
-Requirement already satisfied: fastjsonschema&gt;=2.15 in /usr/local/lib/python3.13/dist-packages (from nbformat&gt;=5.7-&gt;nbconvert) (2.22.3)
-Requirement already satisfied: jsonschema&gt;=2.6 in /usr/local/lib/python3.13/dist-packages (from nbformat&gt;=5.7-&gt;nbconvert) (4.26.0)
-Requirement already satisfied: attrs&gt;=22.2.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema&gt;=2.6-&gt;nbformat&gt;=5.7-&gt;nbconvert) (26.1.0)
-Requirement already satisfied: jsonschema-specifications&gt;=2023.03.6 in /usr/local/lib/python3.13/dist-packages (from jsonschema&gt;=2.6-&gt;nbformat&gt;=5.7-&gt;nbconvert) (2025.9.1)
-Requirement already satisfied: referencing&gt;=0.28.4 in /usr/local/lib/python3.13/dist-packages (from jsonschema&gt;=2.6-&gt;nbformat&gt;=5.7-&gt;nbconvert) (0.37.0)
-Requirement already satisfied: rpds-py&gt;=0.25.0 in /usr/local/lib/python3.13/dist-packages (from jsonschema&gt;=2.6-&gt;nbformat&gt;=5.7-&gt;nbconvert) (2026.9.1)
-Requirement already satisfied: six&gt;=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil&gt;=2.8.2-&gt;jupyter-client&gt;=6.1.12-&gt;nbclient&gt;=0.5.0-&gt;nbconvert) (1.17.0)
-Requirement already satisfied: soupsieve&gt;1.2 in /usr/local/lib/python3.13/dist-packages (from beautifulsoup4-&gt;nbconvert) (4.1.5)
-Requirement already satisfied: typing-extensions&gt;=4.0.0 in /usr/local/lib/python3.13/dist-packages (from beautifulsoup4-&gt;nbconvert) (4.16.0)
+<pre>[NbConvertApp] Converting notebook /content/drive/MyDrive/Colab Notebooks/2010-2025  NBA_Salary_Analysis.ipynb to html
 </pre>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">drive</span>
-<span class="n">drive</span><span class="o">.</span><span class="n">mount</span><span class="p">(</span><span class="s1">'/content/drive'</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="err">!</span><span class="n">jupyter</span> <span class="n">nbconvert</span> <span class="o">--</span><span class="n">to</span> <span class="n">html</span> <span class="o">--</span><span class="n">no</span><span class="o">-</span><span class="n">prompt</span> <span class="s2">"/content/drive/MyDrive/Colab Notebooks/2010-2025  NBA_Salary_Analysis.ipynb"</span> <span class="o">--</span><span class="n">output</span> <span class="n">index</span> <span class="o">--</span><span class="n">output</span><span class="o">-</span><span class="nb">dir</span> <span class="o">/</span><span class="n">content</span>
-</pre></div>
 </div>
 </div>
 </div>
