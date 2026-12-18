@@ -1,7 +1,7 @@
 # NBA Salary Analysis — Seasons 2010–2025
 
 ## Live Project Showcase
-
+https://chrisrodim206.github.io/NBA_Salary_Analysis_Math237/
 ## Project Overview
 
 NBA player salary analysis and prediction using data science
